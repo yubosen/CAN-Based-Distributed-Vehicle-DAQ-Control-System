@@ -1,0 +1,13 @@
+gen_dashboard\lv_lru.o: ../lvgl/src/misc/lv_lru.c
+gen_dashboard\lv_lru.o: ../lvgl/src/misc/lv_lru.h
+gen_dashboard\lv_lru.o: ../lvgl/src/misc/../lv_conf_internal.h
+gen_dashboard\lv_lru.o: E:\ARM\ARM\ARMCC\Bin\..\include\stdint.h
+gen_dashboard\lv_lru.o: ../lvgl/src/misc/../lv_conf_kconfig.h
+gen_dashboard\lv_lru.o: ../lvgl/src/misc/../../../lv_conf.h
+gen_dashboard\lv_lru.o: ../lvgl/src/misc/lv_types.h
+gen_dashboard\lv_lru.o: E:\ARM\ARM\ARMCC\Bin\..\include\stddef.h
+gen_dashboard\lv_lru.o: ../lvgl/src/misc/lv_math.h
+gen_dashboard\lv_lru.o: ../lvgl/src/misc/lv_mem.h
+gen_dashboard\lv_lru.o: E:\ARM\ARM\ARMCC\Bin\..\include\string.h
+gen_dashboard\lv_lru.o: ../lvgl/src/misc/lv_assert.h
+gen_dashboard\lv_lru.o: ../lvgl/src/misc/lv_log.h

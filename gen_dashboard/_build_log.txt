@@ -1,0 +1,11 @@
+﻿C files: 172
+缂栬瘧瀹屾垚: 172 鏂囦欢 0 閿欒
+鏋勫缓鎴愬姛:
+
+FullName                                                                                   Length LastWriteTime     
+--------                                                                                   ------ -------------     
+C:\Users\COLORFUL\Desktop\cloud_disk\gen_dashboard\MDK-ARM\gen_dashboard\gen_dashboard.axf 583680 2026/9/17 15:50:03
+C:\Users\COLORFUL\Desktop\cloud_disk\gen_dashboard\MDK-ARM\gen_dashboard\gen_dashboard.hex 770061 2026/9/17 15:50:03
+
+
+    240224       5820      33300        232          0          0   ROM Totals for C:/Users/COLORFUL/Desktop/cloud_disk/gen_dashboard/MDK-ARM/gen_dashboard/gen_dashboard.axf

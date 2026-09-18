@@ -1,0 +1,14 @@
+gen_dashboard\lv_anim_timeline.o: ../lvgl/src/misc/lv_anim_timeline.c
+gen_dashboard\lv_anim_timeline.o: ../lvgl/src/misc/lv_anim_timeline.h
+gen_dashboard\lv_anim_timeline.o: ../lvgl/src/misc/lv_anim.h
+gen_dashboard\lv_anim_timeline.o: ../lvgl/src/misc/../lv_conf_internal.h
+gen_dashboard\lv_anim_timeline.o: E:\ARM\ARM\ARMCC\Bin\..\include\stdint.h
+gen_dashboard\lv_anim_timeline.o: ../lvgl/src/misc/../lv_conf_kconfig.h
+gen_dashboard\lv_anim_timeline.o: ../lvgl/src/misc/../../../lv_conf.h
+gen_dashboard\lv_anim_timeline.o: E:\ARM\ARM\ARMCC\Bin\..\include\stdbool.h
+gen_dashboard\lv_anim_timeline.o: E:\ARM\ARM\ARMCC\Bin\..\include\stddef.h
+gen_dashboard\lv_anim_timeline.o: ../lvgl/src/misc/lv_mem.h
+gen_dashboard\lv_anim_timeline.o: E:\ARM\ARM\ARMCC\Bin\..\include\string.h
+gen_dashboard\lv_anim_timeline.o: ../lvgl/src/misc/lv_types.h
+gen_dashboard\lv_anim_timeline.o: ../lvgl/src/misc/lv_assert.h
+gen_dashboard\lv_anim_timeline.o: ../lvgl/src/misc/lv_log.h

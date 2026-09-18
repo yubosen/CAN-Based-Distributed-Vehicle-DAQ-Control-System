@@ -1,0 +1,16 @@
+gen_dashboard\lv_font.o: ../lvgl/src/font/lv_font.c
+gen_dashboard\lv_font.o: ../lvgl/src/font/lv_font.h
+gen_dashboard\lv_font.o: ../lvgl/src/font/../lv_conf_internal.h
+gen_dashboard\lv_font.o: E:\ARM\ARM\ARMCC\Bin\..\include\stdint.h
+gen_dashboard\lv_font.o: ../lvgl/src/font/../lv_conf_kconfig.h
+gen_dashboard\lv_font.o: ../lvgl/src/font/../../../lv_conf.h
+gen_dashboard\lv_font.o: E:\ARM\ARM\ARMCC\Bin\..\include\stddef.h
+gen_dashboard\lv_font.o: E:\ARM\ARM\ARMCC\Bin\..\include\stdbool.h
+gen_dashboard\lv_font.o: ../lvgl/src/font/lv_symbol_def.h
+gen_dashboard\lv_font.o: ../lvgl/src/font/../misc/lv_area.h
+gen_dashboard\lv_font.o: ../lvgl/src/font/../misc/lv_utils.h
+gen_dashboard\lv_font.o: ../lvgl/src/font/../misc/lv_log.h
+gen_dashboard\lv_font.o: ../lvgl/src/font/../misc/lv_types.h
+gen_dashboard\lv_font.o: ../lvgl/src/font/../misc/lv_assert.h
+gen_dashboard\lv_font.o: ../lvgl/src/font/../misc/lv_mem.h
+gen_dashboard\lv_font.o: E:\ARM\ARM\ARMCC\Bin\..\include\string.h

@@ -1,0 +1,16 @@
+gen_dashboard\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/tasks.c
+gen_dashboard\tasks.o: E:\ARM\ARM\ARMCC\Bin\..\include\stdlib.h
+gen_dashboard\tasks.o: E:\ARM\ARM\ARMCC\Bin\..\include\string.h
+gen_dashboard\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+gen_dashboard\tasks.o: E:\ARM\ARM\ARMCC\Bin\..\include\stddef.h
+gen_dashboard\tasks.o: E:\ARM\ARM\ARMCC\Bin\..\include\stdint.h
+gen_dashboard\tasks.o: ../Core/Inc/FreeRTOSConfig.h
+gen_dashboard\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+gen_dashboard\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+gen_dashboard\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+gen_dashboard\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+gen_dashboard\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+gen_dashboard\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+gen_dashboard\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+gen_dashboard\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
+gen_dashboard\tasks.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/stack_macros.h

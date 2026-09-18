@@ -1,0 +1,11 @@
+gen_dashboard\lv_printf.o: ../lvgl/src/misc/lv_printf.c
+gen_dashboard\lv_printf.o: ../lvgl/src/misc/lv_printf.h
+gen_dashboard\lv_printf.o: ../lvgl/src/misc/../lv_conf_internal.h
+gen_dashboard\lv_printf.o: E:\ARM\ARM\ARMCC\Bin\..\include\stdint.h
+gen_dashboard\lv_printf.o: ../lvgl/src/misc/../lv_conf_kconfig.h
+gen_dashboard\lv_printf.o: ../lvgl/src/misc/../../../lv_conf.h
+gen_dashboard\lv_printf.o: E:\ARM\ARM\ARMCC\Bin\..\include\stdarg.h
+gen_dashboard\lv_printf.o: E:\ARM\ARM\ARMCC\Bin\..\include\stddef.h
+gen_dashboard\lv_printf.o: ../lvgl/src/misc/lv_types.h
+gen_dashboard\lv_printf.o: E:\ARM\ARM\ARMCC\Bin\..\include\stdbool.h
+gen_dashboard\lv_printf.o: E:\ARM\ARM\ARMCC\Bin\..\include\float.h

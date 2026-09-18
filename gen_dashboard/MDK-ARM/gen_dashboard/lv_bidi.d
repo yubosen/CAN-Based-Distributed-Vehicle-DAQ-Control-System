@@ -1,0 +1,17 @@
+gen_dashboard\lv_bidi.o: ../lvgl/src/misc/lv_bidi.c
+gen_dashboard\lv_bidi.o: E:\ARM\ARM\ARMCC\Bin\..\include\stddef.h
+gen_dashboard\lv_bidi.o: ../lvgl/src/misc/lv_bidi.h
+gen_dashboard\lv_bidi.o: ../lvgl/src/misc/../lv_conf_internal.h
+gen_dashboard\lv_bidi.o: E:\ARM\ARM\ARMCC\Bin\..\include\stdint.h
+gen_dashboard\lv_bidi.o: ../lvgl/src/misc/../lv_conf_kconfig.h
+gen_dashboard\lv_bidi.o: ../lvgl/src/misc/../../../lv_conf.h
+gen_dashboard\lv_bidi.o: E:\ARM\ARM\ARMCC\Bin\..\include\stdbool.h
+gen_dashboard\lv_bidi.o: ../lvgl/src/misc/lv_txt.h
+gen_dashboard\lv_bidi.o: E:\ARM\ARM\ARMCC\Bin\..\include\stdarg.h
+gen_dashboard\lv_bidi.o: ../lvgl/src/misc/lv_area.h
+gen_dashboard\lv_bidi.o: ../lvgl/src/misc/../font/lv_font.h
+gen_dashboard\lv_bidi.o: ../lvgl/src/misc/../font/lv_symbol_def.h
+gen_dashboard\lv_bidi.o: ../lvgl/src/misc/lv_printf.h
+gen_dashboard\lv_bidi.o: ../lvgl/src/misc/lv_types.h
+gen_dashboard\lv_bidi.o: ../lvgl/src/misc/../misc/lv_mem.h
+gen_dashboard\lv_bidi.o: E:\ARM\ARM\ARMCC\Bin\..\include\string.h

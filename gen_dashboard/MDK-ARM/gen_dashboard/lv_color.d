@@ -1,0 +1,13 @@
+gen_dashboard\lv_color.o: ../lvgl/src/misc/lv_color.c
+gen_dashboard\lv_color.o: ../lvgl/src/misc/lv_color.h
+gen_dashboard\lv_color.o: ../lvgl/src/misc/../lv_conf_internal.h
+gen_dashboard\lv_color.o: E:\ARM\ARM\ARMCC\Bin\..\include\stdint.h
+gen_dashboard\lv_color.o: ../lvgl/src/misc/../lv_conf_kconfig.h
+gen_dashboard\lv_color.o: ../lvgl/src/misc/../../../lv_conf.h
+gen_dashboard\lv_color.o: ../lvgl/src/misc/lv_assert.h
+gen_dashboard\lv_color.o: ../lvgl/src/misc/lv_log.h
+gen_dashboard\lv_color.o: ../lvgl/src/misc/lv_types.h
+gen_dashboard\lv_color.o: ../lvgl/src/misc/lv_mem.h
+gen_dashboard\lv_color.o: E:\ARM\ARM\ARMCC\Bin\..\include\stddef.h
+gen_dashboard\lv_color.o: E:\ARM\ARM\ARMCC\Bin\..\include\string.h
+gen_dashboard\lv_color.o: ../lvgl/src/misc/lv_math.h

@@ -1,0 +1,13 @@
+gen_dashboard\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c
+gen_dashboard\heap_4.o: E:\ARM\ARM\ARMCC\Bin\..\include\stdlib.h
+gen_dashboard\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+gen_dashboard\heap_4.o: E:\ARM\ARM\ARMCC\Bin\..\include\stddef.h
+gen_dashboard\heap_4.o: E:\ARM\ARM\ARMCC\Bin\..\include\stdint.h
+gen_dashboard\heap_4.o: ../Core/Inc/FreeRTOSConfig.h
+gen_dashboard\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+gen_dashboard\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+gen_dashboard\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+gen_dashboard\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+gen_dashboard\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+gen_dashboard\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+gen_dashboard\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

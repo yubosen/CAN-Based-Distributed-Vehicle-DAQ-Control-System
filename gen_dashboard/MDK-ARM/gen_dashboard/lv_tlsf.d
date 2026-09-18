@@ -1,0 +1,13 @@
+gen_dashboard\lv_tlsf.o: ../lvgl/src/misc/lv_tlsf.c
+gen_dashboard\lv_tlsf.o: ../lvgl/src/misc/../lv_conf_internal.h
+gen_dashboard\lv_tlsf.o: E:\ARM\ARM\ARMCC\Bin\..\include\stdint.h
+gen_dashboard\lv_tlsf.o: ../lvgl/src/misc/../lv_conf_kconfig.h
+gen_dashboard\lv_tlsf.o: ../lvgl/src/misc/../../../lv_conf.h
+gen_dashboard\lv_tlsf.o: E:\ARM\ARM\ARMCC\Bin\..\include\limits.h
+gen_dashboard\lv_tlsf.o: ../lvgl/src/misc/lv_tlsf.h
+gen_dashboard\lv_tlsf.o: E:\ARM\ARM\ARMCC\Bin\..\include\stddef.h
+gen_dashboard\lv_tlsf.o: ../lvgl/src/misc/lv_mem.h
+gen_dashboard\lv_tlsf.o: E:\ARM\ARM\ARMCC\Bin\..\include\string.h
+gen_dashboard\lv_tlsf.o: ../lvgl/src/misc/lv_types.h
+gen_dashboard\lv_tlsf.o: ../lvgl/src/misc/lv_log.h
+gen_dashboard\lv_tlsf.o: ../lvgl/src/misc/lv_assert.h

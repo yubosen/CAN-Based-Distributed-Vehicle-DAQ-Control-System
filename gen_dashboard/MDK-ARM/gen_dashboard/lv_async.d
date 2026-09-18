@@ -1,0 +1,13 @@
+gen_dashboard\lv_async.o: ../lvgl/src/misc/lv_async.c
+gen_dashboard\lv_async.o: ../lvgl/src/misc/lv_async.h
+gen_dashboard\lv_async.o: ../lvgl/src/misc/lv_types.h
+gen_dashboard\lv_async.o: E:\ARM\ARM\ARMCC\Bin\..\include\stdint.h
+gen_dashboard\lv_async.o: ../lvgl/src/misc/lv_mem.h
+gen_dashboard\lv_async.o: ../lvgl/src/misc/../lv_conf_internal.h
+gen_dashboard\lv_async.o: ../lvgl/src/misc/../lv_conf_kconfig.h
+gen_dashboard\lv_async.o: ../lvgl/src/misc/../../../lv_conf.h
+gen_dashboard\lv_async.o: E:\ARM\ARM\ARMCC\Bin\..\include\stddef.h
+gen_dashboard\lv_async.o: E:\ARM\ARM\ARMCC\Bin\..\include\string.h
+gen_dashboard\lv_async.o: ../lvgl/src/misc/lv_timer.h
+gen_dashboard\lv_async.o: ../lvgl/src/misc/../hal/lv_hal_tick.h
+gen_dashboard\lv_async.o: E:\ARM\ARM\ARMCC\Bin\..\include\stdbool.h
